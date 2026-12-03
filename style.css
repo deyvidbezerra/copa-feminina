@@ -1,0 +1,257 @@
+/* ==========================================================
+   Copa Feminina 2027 — Wireframe visual
+   Fonte: Inter · Paleta: preto, branco e cinzas
+   ========================================================== */
+
+/* ---------- Reset ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1F1F1F;
+  background: #FFFFFF;
+  line-height: 1.5;
+}
+
+/* ---------- Header ---------- */
+header {
+  border-bottom: 1px solid #BDBDBD;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  /* centraliza o conteúdo até 1200px sem precisar de div interna */
+  padding: 16px max(24px, calc((100% - 1200px) / 2 + 24px));
+}
+
+header p {
+  font-size: 20px;
+  padding: 10px 0;
+}
+
+/* ---------- Logo ---------- */
+.logo {
+  display: inline-block;
+  padding: 6px 0;
+}
+
+.logo img {
+  display: block;
+  height: 60px;   /* altura da logo: ajuste como preferir */
+  width: auto;    /* mantém a proporção */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 12px 14px;
+  color: #1F1F1F;
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* ---------- Main ---------- */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+
+main > section + section {
+  margin-top: 32px;
+}
+
+/* ---------- Botões (links dentro das seções) ---------- */
+.hero-texto a,
+.ingressos a {
+  display: inline-block;
+  padding: 14px 22px;
+  border: 2px solid #1F1F1F;
+  border-radius: 8px;
+  background: #1F1F1F;
+  color: #FFFFFF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* segundo botão do hero em estilo "outline" */
+.hero-texto a + a {
+  background: transparent;
+  color: #1F1F1F;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: center;
+  padding: 56px 0 24px;
+}
+
+.hero-texto {
+  flex: 1 1 380px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.hero-texto > p,
+.hero-texto > h1 {
+  flex: 0 0 100%;
+}
+
+.hero-texto h1 {
+  font-size: 48px;
+  line-height: 1.1;
+}
+
+.hero-texto > p {
+  font-size: 18px;
+  color: #444444;
+}
+
+.hero-texto > h1 + p {
+  margin-bottom: 8px;
+}
+
+.hero img {
+  flex: 1 1 380px;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 2px dashed #9E9E9E;
+  background: #F2F2F2;
+  border-radius: 12px;
+}
+
+/* ---------- Contagem regressiva ---------- */
+.contagem {
+  background: #F2F2F2;
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.contagem h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.contagem p {
+  font-size: 16px;
+  color: #555555;
+}
+
+.contagem span {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1F1F1F;
+  margin-left: 16px;
+}
+
+.contagem span:first-child {
+  margin-left: 0;
+}
+
+/* ---------- Ingressos ---------- */
+.ingressos {
+  border: 2px solid #1F1F1F;
+  border-radius: 12px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.ingressos h2 {
+  font-size: 26px;
+}
+
+.ingressos p {
+  font-size: 16px;
+  color: #444444;
+}
+
+/* ---------- Explore a Copa ---------- */
+.explore {
+  padding-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.explore h2 {
+  grid-column: 1 / -1;
+  font-size: 28px;
+}
+
+.explore article {
+  border: 1px solid #BDBDBD;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.explore h3 {
+  font-size: 20px;
+}
+
+.explore article p {
+  color: #444444;
+}
+
+.explore article a {
+  color: #1F1F1F;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 0;
+}
+
+/* ---------- Footer (caso você adicione um) ---------- */
+footer {
+  border-top: 1px solid #BDBDBD;
+}
+
+footer p {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 640px) {
+  .hero-texto h1 {
+    font-size: 32px;
+  }
+
+  .contagem span {
+    display: block;
+    margin-left: 0;
+    font-size: 28px;
+  }
+}
