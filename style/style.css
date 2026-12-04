@@ -287,3 +287,8 @@ footer p {
   border-radius: 8px;
 }
 
+.explore article {
+    background: #ffffff;
+    border: 1px solid #d0d0d6;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
