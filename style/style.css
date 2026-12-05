@@ -387,3 +387,8 @@ footer p {
   }
 }
 
+#aviso {
+  font-size: 13px;
+  color: #b00020;
+  margin-top: 4px;
+}
