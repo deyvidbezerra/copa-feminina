@@ -27,43 +27,50 @@
 
      <main>
 
-        <section class="selecoes">
-            
-            <h1>Seleções classificadas</h1>
-            <h3>32 vagas no total. A lista cresce conforme as eliminatórias e as repescagens terminam.</h3>
+        <div class="painel-filtros">
+    <div class="filtros" role="group" aria-label="Filtrar por confederação">
+        <button type="button" class="filtro ativo" data-filtro="todas">Todas</button>
+        <button type="button" class="filtro" data-filtro="AFC">AFC</button>
+        <button type="button" class="filtro" data-filtro="CAF">CAF</button>
+        <button type="button" class="filtro" data-filtro="Concacaf">Concacaf</button>
+        <button type="button" class="filtro" data-filtro="Conmebol">Conmebol</button>
+        <button type="button" class="filtro" data-filtro="OFC">OFC</button>
+        <button type="button" class="filtro" data-filtro="UEFA">UEFA</button>
+    </div>
 
+    <div class="busca">
+        <label for="busca">Buscar seleção</label>
+        <input type="search" id="busca" placeholder="Digite um nome">
+    </div>
 
-        </section>
+    <p id="resultado" aria-live="polite"></p>
+</div>
 
-        <form id="form-busca">
-            <label for="busca">Pesquisar seleção:</label>
-            <input type="search" id="busca" placeholder="Digite o nome da seleção">
-            <button type="submit">Buscar</button>
-        </form>
+<section id="selecoes" class="lista-selecoes">
 
-        <p id="resultado" aria-live="polite"></p>
+    <article class="card" data-confederacao="Conmebol">
+        <img src="img/Brasil.jpg" alt="Bandeira do Brasil">
+        <h3>Brasil</h3>
+        <p>Conmebol</p>
+    </article>
 
-    <section id="selecoes" class="selecao">
+    <article class="card" data-confederacao="Concacaf">
+        <img src="img/EUA.jpg" alt="Bandeira dos Estados Unidos">
+        <h3>Estados Unidos</h3>
+        <p>Concacaf</p>
+    </article>
 
-        <article>
-            <h3>Brasil</h3>
-            <img src="img/Brasil.jpg" alt="Seleção Brasileira" width="200" height="150">
-        </article>
+    <article class="card" data-confederacao="AFC">
+        <img src="img/Japao.jpg" alt="Bandeira do Japão">
+        <h3>Japão</h3>
+        <p>AFC</p>
+    </article>
 
-            <article>
-                <h3>Estados Unidos</h3>
-                <img src="img/EUA.jpg" alt="Seleção dos Estados Unidos" width="200" height="150">
-        </article>
-
-        <article>
-            <h3>Japão</h3>
-            <img src="img/Japao.jpg" alt="Seleção do Japão" width="200" height="150">
-        </article>
-
-        <article>
-            <h3>Espanha</h3>
-            <img src="img/Espanha.jpg" alt="Seleção da Espanha" width="200" height="150">
-        </article>
+    <article class="card" data-confederacao="UEFA">
+        <img src="img/Espanha.jpg" alt="Bandeira da Espanha">
+        <h3>Espanha</h3>
+        <p>UEFA</p>
+    </article>
 
 </section>
      </main>
