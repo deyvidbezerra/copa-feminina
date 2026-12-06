@@ -11,76 +11,84 @@
 </head>
 <body>
     <div class="pagina">
-     <header>
-        <a href="index.html" class="logo">
-            <img src="img/logo.jpg" alt="Copa Feminina 2027">
-        </a>
-        <nav aria-label="Principal">
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
-                <li><a href="sedes.html">Sedes</a></li>
-                <li><a href="jogos.html">Jogos</a></li>
-            </ul>
-        </nav>
-     </header>
 
-     <main>
+        <header>
+            <a href="index.html" class="logo">
+                <img src="img/logo.jpg" alt="Copa Feminina 2027">
+            </a>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
+                    <li><a href="sedes.html">Sedes</a></li>
+                    <li><a href="jogos.html">Jogos</a></li>
+                </ul>
+            </nav>
+        </header>
 
-        <section>
-            <h1>Seleções classificadas</h1>
-            <h3>32 vagas no total. A lista cresce conforme as eliminatórias e as repescagens terminam.</h3>
-        </section>
+        <main>
 
-        <div class="painel-filtros">
-    <div class="filtros" role="group" aria-label="Filtrar por confederação">
-        <button type="button" class="filtro ativo" data-filtro="todas">Todas</button>
-        <button type="button" class="filtro" data-filtro="AFC">AFC</button>
-        <button type="button" class="filtro" data-filtro="CAF">CAF</button>
-        <button type="button" class="filtro" data-filtro="Concacaf">Concacaf</button>
-        <button type="button" class="filtro" data-filtro="Conmebol">Conmebol</button>
-        <button type="button" class="filtro" data-filtro="OFC">OFC</button>
-        <button type="button" class="filtro" data-filtro="UEFA">UEFA</button>
+            <section>
+                <h1>Seleções classificadas</h1>
+                <h3>32 vagas no total. A lista cresce conforme as eliminatórias e as repescagens terminam.</h3>
+            </section>
+
+            <div class="painel-filtros">
+                <div class="filtros" role="group" aria-label="Filtrar por confederação">
+                    <button type="button" class="filtro ativo" data-filtro="todas">Todas</button>
+                    <button type="button" class="filtro" data-filtro="AFC">AFC</button>
+                    <button type="button" class="filtro" data-filtro="CAF">CAF</button>
+                    <button type="button" class="filtro" data-filtro="Concacaf">Concacaf</button>
+                    <button type="button" class="filtro" data-filtro="Conmebol">Conmebol</button>
+                    <button type="button" class="filtro" data-filtro="OFC">OFC</button>
+                    <button type="button" class="filtro" data-filtro="UEFA">UEFA</button>
+                </div>
+
+                <div class="busca">
+                    <label for="busca">Buscar seleção</label>
+                    <input type="search" id="busca" placeholder="Digite um nome">
+                    <p id="aviso" aria-live="polite"></p>
+                </div>
+
+                <p id="resultado" aria-live="polite"></p>
+            </div>
+
+            <section id="selecoes" class="lista-selecoes">
+
+                <article class="card" data-confederacao="Conmebol">
+                    <img src="img/Brasil.jpg" alt="Bandeira do Brasil">
+                    <h3>Brasil</h3>
+                    <p>Conmebol</p>
+                </article>
+
+                <article class="card" data-confederacao="Concacaf">
+                    <img src="img/EUA.jpg" alt="Bandeira dos Estados Unidos">
+                    <h3>Estados Unidos</h3>
+                    <p>Concacaf</p>
+                </article>
+
+                <article class="card" data-confederacao="AFC">
+                    <img src="img/Japao.jpg" alt="Bandeira do Japão">
+                    <h3>Japão</h3>
+                    <p>AFC</p>
+                </article>
+
+                <article class="card" data-confederacao="UEFA">
+                    <img src="img/Espanha.jpg" alt="Bandeira da Espanha">
+                    <h3>Espanha</h3>
+                    <p>UEFA</p>
+                </article>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 Copa do Mundo Feminina 2027. Todos os direitos reservados.</p>
+        </footer>
+
     </div>
 
-    <div class="busca">
-        <label for="busca">Buscar seleção</label>
-        <input type="search" id="busca" placeholder="Digite um nome">
-        <p id="aviso" aria-live="polite"></p>
-    </div>
-
-    <p id="resultado" aria-live="polite"></p>
-</div>
-
-<section id="selecoes" class="lista-selecoes">
-
-    <article class="card" data-confederacao="Conmebol">
-        <img src="img/Brasil.jpg" alt="Bandeira do Brasil">
-        <h3>Brasil</h3>
-        <p>Conmebol</p>
-    </article>
-
-    <article class="card" data-confederacao="Concacaf">
-        <img src="img/EUA.jpg" alt="Bandeira dos Estados Unidos">
-        <h3>Estados Unidos</h3>
-        <p>Concacaf</p>
-    </article>
-
-    <article class="card" data-confederacao="AFC">
-        <img src="img/Japao.jpg" alt="Bandeira do Japão">
-        <h3>Japão</h3>
-        <p>AFC</p>
-    </article>
-
-    <article class="card" data-confederacao="UEFA">
-        <img src="img/Espanha.jpg" alt="Bandeira da Espanha">
-        <h3>Espanha</h3>
-        <p>UEFA</p>
-    </article>
-
-</section>
-     </main>
-    </div>
     <script src="js/selecoes.js"></script>
 </body>
 </html>

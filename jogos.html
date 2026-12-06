@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="style/style.css">    
 </head>
 <body>
-    <div class="pagina">  
+  <div class="pagina">  
        <header>
           <a href="index.html" class="logo">
             <img src="img/logo.jpg" alt="Copa Feminina 2027">
@@ -25,109 +25,116 @@
             </nav>
         </header>
         
-<main class="container">
-  <div class="layout-jogos">
+    <main class="container">
+      <div class="layout-jogos">
 
-    <!-- Coluna esquerda -->
-    <section class="coluna-jogos">
-      <h1>Jogos do Brasil</h1>
-      <p class="subtitulo">Fase de grupos. As adversárias saem no sorteio.</p>
+        <!-- Coluna esquerda -->
+        <section class="coluna-jogos">
+          <h1>Jogos do Brasil</h1>
+          <p class="subtitulo">Fase de grupos. As adversárias saem no sorteio.</p>
 
-      <article class="jogo">
-        <div class="data">
-          <strong>24</strong>
-          <span>jun</span>
-        </div>
-        <div class="info">
-          <h2>Brasil x [Adversária]</h2>
-          <p>Rio de Janeiro · Maracanã · jogo de abertura</p>
-        </div>
-      </article>
-
-      <article class="jogo">
-        <div class="data">
-          <strong>29</strong>
-          <span>jun</span>
-        </div>
-        <div class="info">
-          <h2>Brasil x [Adversária]</h2>
-          <p>São Paulo · [Estádio]</p>
-        </div>
-      </article>
-
-      <article class="jogo">
-        <div class="data">
-          <strong>04</strong>
-          <span>jul</span>
-        </div>
-        <div class="info">
-          <h2>Brasil x [Adversária]</h2>
-          <p>Brasília · [Estádio]</p>
-        </div>
-      </article>
-    </section>
-
-    <!-- Coluna direita -->
-    <aside class="palpite">
-      <h2>Deixe seu palpite</h2>
-      <p class="obrigatorio">Campos com * são obrigatórios.</p>
-
-      <form action="jogos.html" method="get">
-        <label for="nome">Nome *</label>
-        <input type="text" id="nome" name="nome" required>
-
-        <label for="email">E-mail *</label>
-        <input type="email" id="email" name="email" required>
-
-        <fieldset>
-          <legend>Brasil x [Adversária] · 24/06</legend>
-          <div class="placar">
-            <div>
-              <label for="gols-brasil-1">Gols do Brasil</label>
-              <input type="number" id="gols-brasil-1" name="gols_brasil_1" min="0">
+          <article class="jogo">
+            <div class="data">
+              <strong>24</strong>
+              <span>jun</span>
             </div>
-            <div>
-              <label for="gols-adv-1">Gols da adversária</label>
-              <input type="number" id="gols-adv-1" name="gols_adv_1" min="0">
+            <div class="info">
+              <h2> <img src="img/Brasil.jpg" alt="Bandeira do Brasil">
+                Brasil x [Adversária]</h2>
+              <p>Rio de Janeiro · Maracanã · jogo de abertura</p>
             </div>
-          </div>
-        </fieldset>
+          </article>
 
-        <fieldset>
-          <legend>Brasil x [Adversária] · 29/06</legend>
-          <div class="placar">
-            <div>
-              <label for="gols-brasil-2">Gols do Brasil</label>
-              <input type="number" id="gols-brasil-2" name="gols_brasil_2" min="0">
+          <article class="jogo">
+            <div class="data">
+              <strong>29</strong>
+              <span>jun</span>
             </div>
-            <div>
-              <label for="gols-adv-2">Gols da adversária</label>
-              <input type="number" id="gols-adv-2" name="gols_adv_2" min="0">
+            <div class="info">
+              <h2> <img src="img/Brasil.jpg" alt="Bandeira do Brasil">
+                Brasil x [Adversária]</h2>
+              <p>São Paulo · [Estádio]</p>
             </div>
-          </div>
-        </fieldset>
+          </article>
 
-        <fieldset>
-          <legend>Brasil x [Adversária] · 04/07</legend>
-          <div class="placar">
-            <div>
-              <label for="gols-brasil-3">Gols do Brasil</label>
-              <input type="number" id="gols-brasil-3" name="gols_brasil_3" min="0">
+          <article class="jogo">
+            <div class="data">
+              <strong>04</strong>
+              <span>jul</span>
             </div>
-            <div>
-              <label for="gols-adv-3">Gols da adversária</label>
-              <input type="number" id="gols-adv-3" name="gols_adv_3" min="0">
+            <div class="info">
+              <h2> <img src="img/Brasil.jpg" alt="Bandeira do Brasil">
+                Brasil x [Adversária]</h2>
+              <p>Brasília · [Estádio]</p>
             </div>
-          </div>
-        </fieldset>
+          </article>
+        </section>
 
-        <button type="submit">Enviar palpite</button>
-      </form>
-    </aside>
+        <!-- Coluna direita -->
+        <aside class="palpite">
+          <h2>Deixe seu palpite</h2>
+          <p class="obrigatorio">Campos com * são obrigatórios.</p>
 
+          <form action="jogos.html" method="get">
+            <label for="nome">Nome *</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required>
+
+            <fieldset>
+              <legend>Brasil x [Adversária] · 24/06</legend>
+              <div class="placar">
+                <div>
+                  <label for="gols-brasil-1">Gols do Brasil</label>
+                  <input type="number" id="gols-brasil-1" name="gols_brasil_1" min="0">
+                </div>
+                <div>
+                  <label for="gols-adv-1">Gols da adversária</label>
+                  <input type="number" id="gols-adv-1" name="gols_adv_1" min="0">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Brasil x [Adversária] · 29/06</legend>
+              <div class="placar">
+                <div>
+                  <label for="gols-brasil-2">Gols do Brasil</label>
+                  <input type="number" id="gols-brasil-2" name="gols_brasil_2" min="0">
+                </div>
+                <div>
+                  <label for="gols-adv-2">Gols da adversária</label>
+                  <input type="number" id="gols-adv-2" name="gols_adv_2" min="0">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Brasil x [Adversária] · 04/07</legend>
+              <div class="placar">
+                <div>
+                  <label for="gols-brasil-3">Gols do Brasil</label>
+                  <input type="number" id="gols-brasil-3" name="gols_brasil_3" min="0">
+                </div>
+                <div>
+                  <label for="gols-adv-3">Gols da adversária</label>
+                  <input type="number" id="gols-adv-3" name="gols_adv_3" min="0">
+                </div>
+              </div>
+            </fieldset>
+
+            <button type="submit">Enviar palpite</button>
+          </form>
+        </aside>
+
+      </div>
+    </main>
   </div>
-</main>
-    </div>
+    <footer>
+      
+      <p>© 2024 Copa do Mundo Feminina 2027. Todos os direitos reservados.</p>
+    </footer>    
 
 </body>
 </html>
