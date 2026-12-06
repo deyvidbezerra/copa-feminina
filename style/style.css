@@ -409,6 +409,7 @@ footer p {
 @media (max-width: 640px) {
   .hero-texto h1 {
     font-size: 32px;
+  }
 
   .lista-selecoes, .lista-sedes {
     grid-template-columns: 1fr;
@@ -424,7 +425,7 @@ footer p {
   .lista-selecoes {
     grid-template-columns: 1fr;
   }
-}
+
 
 #aviso {
   font-size: 13px;
