@@ -14,7 +14,7 @@ body {
 .pagina {
   max-width: 1400px;     
   margin: 0 auto;        
-  background: #E5E7EB;  
+  background: #0587c4;  
   min-height: 100vh;     
 }
 
@@ -122,14 +122,14 @@ main > section + section {
 
 .hero-texto > p {
   font-size: 18px;
-  color: #444444;
+  color: #fffdfd;
 }
 
 .hero-texto > h1 + p {
   margin-bottom: 8px;
 }
 
-.hero img {
+.hero video {
   flex: 1 1 380px;
   min-width: 0;
   max-width: 100%;
@@ -142,7 +142,7 @@ main > section + section {
 }
 
 .contagem {
-  background: #ffffff;
+  background:   #ffffff;
   border: 2px solid #1F1F1F;
   border-radius: 12px;
   padding: 32px 24px;
@@ -354,7 +354,7 @@ footer p {
 
 .sedes h3 {
   font-weight: 400;
-  color: #444444;
+  color: #ffffff;
 }
 
 .lista-sedes {
@@ -445,7 +445,7 @@ footer p {
 
 .subtitulo {
   font-size: 0.85rem;
-  color: #444;
+  color: #ffffff;
   margin: 0 0 20px;
 }
 
