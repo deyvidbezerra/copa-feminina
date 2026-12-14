@@ -14,12 +14,13 @@ body {
 .pagina {
   max-width: 1400px;     
   margin: 0 auto;        
-  background: #0587c4;  
+  background: #959ca0;  
   min-height: 100vh;     
 }
 
 
 header {
+  background: #218303;
   border-bottom: 1px solid #BDBDBD;
   display: flex;
   flex-wrap: wrap;
