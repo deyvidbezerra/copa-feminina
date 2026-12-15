@@ -65,4 +65,16 @@ botoes.forEach(function (botao) {
 
 campoBusca.addEventListener('input', atualizarLista);
 
+const lista = document.getElementById('selecoes');
+
+Array.from(cards)
+    .sort(function (a, b) {
+        const nomeA = a.querySelector('h3').textContent.trim();
+        const nomeB = b.querySelector('h3').textContent.trim();
+        return nomeA.localeCompare(nomeB, 'pt-BR');
+    })
+    .forEach(function (card) {
+        lista.appendChild(card);
+    });
+    
 atualizarLista();
