@@ -590,3 +590,49 @@ footer p {
   font-weight: 600;
   color: #444444;
 }
+
+.calendario h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 24px 0 8px;
+}
+
+.partida {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.confronto {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+}
+
+.time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.time.casa {
+  justify-content: flex-end;
+}
+
+.time img {
+  width: 30px;
+  height: 20px;
+  object-fit: cover;
+}
+
+.hora {
+  font-size: 24px;
+}
+
+.partida p {
+  font-size: 12px;
+  margin-top: 8px;
+}
