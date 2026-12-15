@@ -14,7 +14,7 @@ body {
 .pagina {
   max-width: 1400px;     
   margin: 0 auto;        
-  background: #959ca0;  
+  background: #9ca8af;  
   min-height: 100vh;     
 }
 
@@ -58,7 +58,7 @@ nav ul {
 nav a {
   display: inline-block;
   padding: 12px 14px;
-  color: #1F1F1F;
+  color: #ffffff;
   text-decoration: none;
 }
 
@@ -336,6 +336,9 @@ footer p {
 
 .card h3 {
   font-size: 18px;
+  border-top: 1px solid #BDBDBD;
+  margin: 4px -16px 0;
+  padding: 12px 16px 0;
 }
 
 .card p {
@@ -580,4 +583,10 @@ footer p {
   width: 24px;
   height: auto;
   border-radius: 2px;
+}
+
+.card .grupo {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444444;
 }
